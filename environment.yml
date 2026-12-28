@@ -1,0 +1,15 @@
+# Creates the "flood-mortgage" environment used by Flood_Mortgage_Risk.ipynb
+# To install: conda env create -f environment.yml
+name: flood-mortgage
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - jupyterlab          # runs the notebook
+  - numpy
+  - pandas
+  - geopandas           # county map
+  - matplotlib          # charts
+  - requests            # downloads the data
+  - jinja2              # formats the county table
